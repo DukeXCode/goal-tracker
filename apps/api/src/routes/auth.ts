@@ -12,7 +12,9 @@ authRoutes.post("/login", async (c) => {
     return c.json({ error: "Auth not configured" }, 500);
   }
 
-  const body = await c.req.json().catch(() => null);
+  const body = await c.req
+    .json<{ username?: unknown; password?: unknown }>()
+    .catch(() => null);
   if (!body || typeof body.username !== "string" || typeof body.password !== "string") {
     return c.json({ error: "Invalid credentials" }, 400);
   }
