@@ -7,11 +7,11 @@
     "docs": "bun run scripts/generate-docs.ts"
   },
   "dependencies": {
-    "hono": "^4",
-    "@goal-tracker/shared": "workspace:*"
+    "@goal-tracker/shared": "workspace:*",
+    "hono": "^5.0.6"
   },
   "devDependencies": {
-    "wrangler": "4",
-    "@cloudflare/workers-types": "^4"
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "wrangler": "^4.177.0"
   }
 }
